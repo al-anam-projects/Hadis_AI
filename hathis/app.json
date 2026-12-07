@@ -1,0 +1,59 @@
+
+{
+  "expo": {
+    "name": "Hadis",
+    "slug": "hathis",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo/logo.png",
+    "scheme": "hadis",
+    "userInterfaceStyle": "automatic",
+
+    "ios": {
+      "icon": "./assets/logo/logo.png",
+      "bundleIdentifier": "com.alanamgroupsteam.hadis"
+    },
+
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0D0B24",
+        "foregroundImage": "./assets/logo/logo.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.alanamgroupsteam.hadis"
+    },
+
+    "web": {
+      "output": "server"
+     
+    },
+
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0D0B24",
+
+          "imageWidth": 76
+        }
+      ]
+    ],
+
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "f4646ea3-ce99-41a7-8469-ea7d8d900768"
+      }
+    }
+  }
+}
